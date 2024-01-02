@@ -13,6 +13,20 @@ The following Screen should pop up.
 - Enter a ```name for your application```, set the hardware to ```ESP32``` and make sure the connection type is ```WiFi```.  
 - After this, navigate to Datastreams > New Datastream > Virtual Pin.  
   
+Your screen should now look like this:  
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/5deb92aa-05cd-41c3-a1f8-686aabd27185" width="400"/>  
+  
+Let's set the following parameters:  
+- Set the Name and Alias to ```status```  
+- Set the Pin to ```V0```  
+- Set the Data Type to ```Integer```  
+- Leave the rest as is.  
+- Select ```Create```.  
+- Select ```Save```.  
+  
+Your screen should now look like this:  
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/f754b69c-45fe-485d-b558-de41681cb404" width="400"/>  
+  
 ## Prerequisites  
 To start off installing the libraries and boards necessary, launch your Arduino IDE.  
 - Navigate to Developer Zone > My Templates.  
