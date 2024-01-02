@@ -26,7 +26,7 @@ Blynk is a low-code IOT software platform for businesses and developers. We'll b
   
 Create an account [here.](https://blynk.cloud/dashboard/login)  
   
-I also recommend installing the mobile app which is on the Google Play store and Apple store for free!  
+I also recommend installing the mobile app which is on the Google Play store and Apple store for free! (Again, this is so that you can receive notifications)  
   
-<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/6b50eb07-4681-4dd6-ad68-af680a82f3ff"="400"/> 
-<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/ea7fb917-5405-49b8-9257-372dcc75c92a"="400"/>  
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/6b50eb07-4681-4dd6-ad68-af680a82f3ff" width="400"/> 
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/ea7fb917-5405-49b8-9257-372dcc75c92a" width="400"/>  
