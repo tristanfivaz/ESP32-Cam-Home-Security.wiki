@@ -1,4 +1,4 @@
-[![MasterHead](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/0fbbed61-1fdd-4d9f-bdc2-ae9ad1e35f24)](https://github.com/tristanfivaz/ESP32-Cam-Home-Security)
+[![MasterHead](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/6322b493-8ca1-440f-9d8d-45c5fcabba4e)](https://github.com/tristanfivaz/ESP32-Cam-Home-Security)
 
 Before continuing through this guide, I recommend that you have some prior experience programming with Arduino and Microcontrollers.  
 You can find the components required for the base project below!  
