@@ -1,14 +1,20 @@
 [![MasterHead](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/6322b493-8ca1-440f-9d8d-45c5fcabba4e)](https://github.com/tristanfivaz/ESP32-Cam-Home-Security)
 
-Before continuing through this guide, I recommend that you have some prior experience programming with Arduino and Microcontrollers.  
-You can find the components required for the base project below!  
+Welcome to Blynk! Here's what your screen should look like after logging in.  
   
-- [ESP32 Cam](https://www.aliexpress.com/item/1005001621697965.html?spm=a2g0o.productlist.main.15.1a70fAvCfAvCPs&algo_pvid=7e79e7ba-d3bb-4bbd-8f55-5dd430bd3fde&algo_exp_id=7e79e7ba-d3bb-4bbd-8f55-5dd430bd3fde-7&pdp_npi=4%40dis%21AUD%217.46%216.11%21%21%214.92%21%21%402103146f17027481654297132ef0a7%2112000016846475558%21sea%21AU%210%21AB&curPageLogUid=R23JGLpAVxib) in the CAM-MB With Antenna package.  
-- And any microUSB cable you have lying around, it has to be able to transfer data!  
-
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/b8dc8c96-524d-41e3-9a18-d47862ec71dd" width="400"/>  
+  
+- Start by selecting Developer Zone > My Templates > New Template.  
+  
+The following Screen should pop up.  
+  
+<img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/3c8d9baa-a1cd-4ef9-a594-03b4765f80e7" width="400"/>  
+  
+- Enter a ```name for your application```, set the hardware to ```ESP32``` and make sure the connection type is ```WiFi```.  
+  
 ## Prerequisites  
 To start off installing the libraries and boards necessary, launch your Arduino IDE.  
-- Navigate to File > Preferences.  
+- Navigate to Developer Zone > My Templates.  
 - Fill in the “Additional Board Manager URLs” field with the following. ```https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json```  
 - Then press okay in the bottom right.  
 - Now navigate to Tools > Board > Boards Manager and install the following device.  
