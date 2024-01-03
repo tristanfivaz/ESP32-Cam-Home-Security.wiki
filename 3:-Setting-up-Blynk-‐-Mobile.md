@@ -14,4 +14,4 @@ You've just completed your mobile application template with Blynk!
   
 Now all you need to do is configure the device on Blynk and Modify the code to your needs.  
   
-[Select the next page to continue!]()  
+[Select the next page to continue!](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/wiki/4:-Registering-ESP32%E2%80%90Cam-as-a-Device)  
