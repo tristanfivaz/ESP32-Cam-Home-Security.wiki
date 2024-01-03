@@ -57,4 +57,4 @@ Congrats! You've just completed your very own web dashboard! Only a couple more 
 The page should now look like this!  
 <img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/56abb600-bc81-46dc-ae51-5316070517e2" width="400"/>  
   
-Select the next page to continue!  
+[Select the next page to continue!](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/wiki/3:-Setting-up-Blynk-%E2%80%90-Mobile)  
