@@ -31,4 +31,4 @@ I also recommend installing the mobile app which is on the Google Play store and
 <img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/6b50eb07-4681-4dd6-ad68-af680a82f3ff" width="400"/> 
 <img src="https://github.com/tristanfivaz/ESP32-Cam-Home-Security/assets/42950803/ea7fb917-5405-49b8-9257-372dcc75c92a" width="400"/>  
   
-[Select the next page to continue!](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/wiki/2:-Setting-up-Blynk)
+[Select the next page to continue!](https://github.com/tristanfivaz/ESP32-Cam-Home-Security/wiki/2:-Setting-up-Blynk-%E2%80%90-Web)
